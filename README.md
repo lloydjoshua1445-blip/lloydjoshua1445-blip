@@ -1,4 +1,4 @@
-![lloydjoshua1445-blip: robots, drones and embedded C++](banner.svg)
+![lloydjoshua1445-blip: robots, drones and embedded C++](https://lloydjoshua1445-blip.github.io/banner.svg)
 
 I write C++ for things that move: VEX V5 robots, a wireless drone project and a five-servo arm.
 
