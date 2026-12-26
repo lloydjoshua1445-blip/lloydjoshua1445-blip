@@ -14,8 +14,8 @@ I write C++ for things that move: VEX V5 robots, a wireless drone project and a 
 
 | Project | What it is |
 | --- | --- |
-| [**CSUN Robot 1**](https://github.com/lloydjoshua1445-blip/CSUNROBOT_1_UPDATED) | Eight-motor drive with a lift and an autonomous routine |
-| [**CSUN Robot 2**](https://github.com/lloydjoshua1445-blip/CSUN_ROBOT_BLACK2) | Six-motor drive with a claw |
+| [**CSUNB Robot 1**](https://github.com/lloydjoshua1445-blip/CSUNROBOT_1_UPDATED) | Eight-motor drive with a lift and an autonomous routine |
+| [**CSUNB Robot 2**](https://github.com/lloydjoshua1445-blip/CSUN_ROBOT_BLACK2) | Six-motor drive with a claw |
 
 Both are built on [EZ-Template](https://github.com/EZ-Robotics/EZ-Template) and PROS.
 
